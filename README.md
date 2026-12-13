@@ -251,3 +251,12 @@ The notebook reads the dataset using the relative path `data/bank-additional-ful
 This project is available under the MIT License.
 
 Copyright (c) 2026 Shlok Arora
+
+
+## What the decision threshold costs
+
+The [source table](data/bank-additional-full.csv) contains 4,640 positive responses in 41,188 rows (11.27%). In the recorded test results, the model flagged 1,162 contacts. Of these, 552 subscribed and 610 did not. A further 376 subscribers fell below the threshold.
+
+For a team with limited calling capacity, compare precision at the daily contact limit against the current threshold. The [notebook](bank_marketing_classification.ipynb) measures response prediction. Estimating the additional subscriptions caused by calling would require a separate controlled comparison. Counts here were checked against the data and recorded results without refitting.
+
+[Reviewed source revision 21ec52a](https://github.com/matinkafashian/AI-Engineer-ML-Challenge-01/tree/21ec52a5e2e51d6bbbd61c5839f1cd7466e4f489)
